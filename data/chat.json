@@ -1,0 +1,10 @@
+{
+  "messages": [
+    {
+      "id": "welcome",
+      "role": "assistant",
+      "text": "Neural link established. I am GhaziAI \u2014 your AI companion. How may I assist you today?",
+      "timestamp": 0
+    }
+  ]
+}

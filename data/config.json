@@ -1,0 +1,11 @@
+{
+  "theme": "#00BFFF",
+  "settings": {
+    "soundEnabled": true,
+    "particlesEnabled": true,
+    "scanLinesEnabled": true,
+    "typingSpeed": 30,
+    "ollamaUrl": "http://localhost:11434",
+    "ollamaModel": "qwen3:1.7b"
+  }
+}
