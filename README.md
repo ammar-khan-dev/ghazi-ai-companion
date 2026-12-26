@@ -1,12 +1,7 @@
 # GhaziAI — AI Companion
 
-
-
 https://github.com/user-attachments/assets/ab0bf1ba-4ded-4eb6-92ec-c6ab4206642f
 
-
-
-> Demo video: `assets/demo.mp4` (28 seconds — dashboard, characters, chat, voice chat, AI tools, memory and settings)
 
 **GhaziAI is my second-semester Generative AI project.** I built it while learning how generative AI models can power a real application: a desktop AI companion with animated anime characters that chats and talks using a local LLM through Ollama — no cloud API key needed. It is a learning project, not a production product.
 
